@@ -1,0 +1,59 @@
+# --- IDE & OS Specific ---
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- React Frontend ---
+Frontend/note-app-ui/node_modules/
+Frontend/note-app-ui/build/
+Frontend/note-app-ui/dist/
+Frontend/note-app-ui/.env.local
+Frontend/note-app-ui/.env.development.local
+Frontend/note-app-ui/.env.test.local
+Frontend/note-app-ui/.env.production.local
+Frontend/note-app-ui/npm-debug.log*
+Frontend/note-app-ui/yarn-debug.log*
+Frontend/note-app-ui/yarn-error.log*
+
+# ---- logs---
+logs/*
+
+# --- Spring Boot (General) ---
+**/target/
+**/build/
+**/*.jar
+**/*.war
+**/*.zip
+**/*.tar.gz
+
+# --- Maven ---
+.mvn/wrapper/maven-wrapper.jar
+**/pom.xml.tag
+**/pom.xml.releaseBackup
+**/pom.xml.versionsBackup
+**/pom.xml.next
+**/release.properties
+**/dependency-reduced-pom.xml
+**/buildNumber.properties
+**/.mvn/timing.properties
+
+# --- Gradle ---
+.gradle/
+**/gradle-app.setting
+!**/gradle-wrapper.jar
+**/gradlew.bat
+
+# --- Logs & Temp ---
+*.log
+logs/
+temp/
+tmp/
+
+# --- Environment Secrets (Crucial for Auth/User services) ---
+.env
+.env.local
+**/application-local.properties
+**/application-local.yml
